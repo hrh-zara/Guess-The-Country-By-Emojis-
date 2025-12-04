@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Country Game</title>
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <header>
+      <div>
+        <h1 id="title">Guess the Country by Emojis</h1>
+        <div class="meta small">Tap the correct country — share your streaks!</div>
+      </div>
+      <div class="controls">
+        <div class="pill" id="modeLabel">Mode: Quick</div>
+        <button class="ghost" id="toggleMode" title="Toggle mode">Toggle Mode</button>
+      </div>
+    </header>
+
+    <section aria-live="polite">
+      <div class="emoji-box" id="emojiBox">🌍</div>
+
+      <div class="choices" id="choices"></div>
+
+      <div class="center">
+        <div class="pill">Score: <span id="score">0</span></div>
+        <div class="pill">Streak: <span id="streak">0</span></div>
+        <div class="pill">Time left: <span id="timer">—</span></div>
+        <div class="pill">Top: <span id="topScore">0</span></div>
+      </div>
+
+      <div class="center" style="margin-top:12px">
+        <button class="btn" id="nextBtn">New Puzzle</button>
+        <button class="ghost" id="dailyBtn">Daily Challenge</button>
+        <button class="ghost" id="shareBtn">Share Result</button>
+      </div>
+
+      <div class="status" style="margin-top:12px">
+        <div class="small">Round: <strong id="round">0</strong></div>
+        <div class="small">Correct: <strong id="correctCount">0</strong></div>
+        <div class="small">Incorrect: <strong id="wrongCount">0</strong></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Built with ❤️ — try to beat your friends. Tip: use the Daily Challenge for one shared puzzle per day.
+    </footer>
+  </main>
+
+  <!-- Link to JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
